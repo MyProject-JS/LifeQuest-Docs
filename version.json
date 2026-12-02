@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "1.1.55",
-  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=55",
-  "notes": "퀘스트 우선순위 설정(긴급·중요·낮음) 및 우선순위순 정렬·위젯 표시 기능 추가",
-  "publishedAt": "2026-11-27T13:11:38.929Z"
+  "versionCode": 56,
+  "versionName": "1.1.56",
+  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=56",
+  "notes": "홈 화면 위젯 백그라운드 양방향 자동 동기화(15분 주기 + 새로고침 버튼) 및 성능 최적화",
+  "publishedAt": "2026-12-02T13:10:27.174Z"
 }
