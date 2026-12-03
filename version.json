@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "1.1.56",
-  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=56",
-  "notes": "홈 화면 위젯 백그라운드 양방향 자동 동기화(15분 주기 + 새로고침 버튼) 및 성능 최적화",
-  "publishedAt": "2026-12-02T13:10:27.174Z"
+  "versionCode": 57,
+  "versionName": "1.1.57",
+  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=57",
+  "notes": "홈 화면 위젯 연속 체크 즉시 반응 최적화(2초 일괄 백그라운드 업로드)",
+  "publishedAt": "2026-12-03T01:50:01.958Z"
 }
