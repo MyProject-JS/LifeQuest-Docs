@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "1.1.57",
-  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=57",
-  "notes": "홈 화면 위젯 연속 체크 즉시 반응 최적화(2초 일괄 백그라운드 업로드)",
-  "publishedAt": "2026-12-03T01:50:01.958Z"
+  "versionCode": 58,
+  "versionName": "1.1.58",
+  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=58",
+  "notes": "위젯 체크 즉시 부분갱신(버벅임 제거) 및 과거 완료 일퀘 이월 차단",
+  "publishedAt": "2026-12-03T14:24:15.742Z"
 }
