@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "1.1.58",
-  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=58",
-  "notes": "위젯 체크 즉시 부분갱신(버벅임 제거) 및 과거 완료 일퀘 이월 차단",
-  "publishedAt": "2026-12-03T14:24:15.742Z"
+  "versionCode": 59,
+  "versionName": "1.1.59",
+  "apkUrl": "https://myproject-js.github.io/LifeQuest-Docs/LifeQuest.apk?v=59",
+  "notes": "1일 퀘스트 원하는 날짜 선택·변경 기능 추가 및 자정 초기화 시 과거 완료 일퀘 위젯 잔존 버그 수정",
+  "publishedAt": "2026-12-09T14:20:45.117Z"
 }
